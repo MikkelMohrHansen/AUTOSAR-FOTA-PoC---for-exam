@@ -1,0 +1,19 @@
+{
+  "github_repo": "your-username/your-firmware-repo",
+  "github_token": null,
+  "github_release_tag": "latest",
+  "firmware_install_path": "/opt/fota/firmware",
+  "rollback_path": "/opt/fota/rollback",
+  "config_path": "/opt/fota/config",
+  "update_manifest_path": "/opt/fota/manifest",
+  "signing_public_key_path": "/opt/fota/keys/public_key.pem",
+  "signing_private_key_path": "/opt/fota/keys/private_key.pem",
+  "enable_signature_verification": true,
+  "check_interval_seconds": 3600,
+  "download_timeout_seconds": 300,
+  "enable_auto_update": false,
+  "max_rollback_versions": 3,
+  "enable_rollback_protection": true,
+  "enable_dry_run": false,
+  "verbose_logging": true
+}
